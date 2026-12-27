@@ -1,0 +1,55 @@
+import {
+  Award,
+  Briefcase,
+  Code2,
+  Compass,
+  Crown,
+  Dumbbell,
+  Feather,
+  Flame,
+  GraduationCap,
+  HeartHandshake,
+  Languages,
+  Layers,
+  LineChart,
+  MessagesSquare,
+  Palette,
+  PenTool,
+  Rocket,
+  ShieldCheck,
+  Sparkles,
+  Target,
+  TrendingUp,
+  Users,
+  type LucideIcon,
+} from "lucide-react";
+
+const ICONS: Record<string, LucideIcon> = {
+  Award,
+  Briefcase,
+  Code2,
+  Compass,
+  Crown,
+  Dumbbell,
+  Feather,
+  Flame,
+  GraduationCap,
+  HeartHandshake,
+  Languages,
+  Layers,
+  LineChart,
+  MessagesSquare,
+  Palette,
+  PenTool,
+  Rocket,
+  ShieldCheck,
+  Sparkles,
+  Target,
+  TrendingUp,
+  Users,
+};
+
+export function Icon({ name, className }: { name: string; className?: string }) {
+  const Comp = ICONS[name] ?? Sparkles;
+  return <Comp className={className} aria-hidden="true" />;
+}
